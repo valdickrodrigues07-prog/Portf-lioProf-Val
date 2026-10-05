@@ -45,8 +45,6 @@ Clique no botão flutuante no canto da tela e escolha **Terminal**. Digite `help
 lista de comandos disponíveis, ou `idioma` para trocar o site entre português e inglês.
 
 
-```
-
 ## 📬 Contato
 
 - Instagram: [@valdickkkk](https://www.instagram.com/valdickrod)
