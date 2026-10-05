@@ -44,14 +44,8 @@ Linux, que é onde resolvo a maior parte dos meus problemas.
 Clique no botão flutuante no canto da tela e escolha **Terminal**. Digite `help` para ver a
 lista de comandos disponíveis, ou `idioma` para trocar o site entre português e inglês.
 
-## 🌐 Como rodar localmente
 
-```bash
-git clone https://github.com/valdickrodrigues07-prog/Portf-lioProf-Val.git
-cd Portf-lioProf-Val
 ```
-
-Depois é só abrir o `index.html` no navegador (ou usar uma extensão tipo Live Server).
 
 ## 📬 Contato
 
