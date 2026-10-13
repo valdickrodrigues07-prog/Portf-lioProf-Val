@@ -246,7 +246,7 @@ function executarComando() {
   } else if (termResponses[cmd]) {
     resp.textContent = termResponses[cmd][currentLang];
     if (cmd === "curriculo") {
-      window.open("https://1drv.ms/b/c/CD638E64F907256B/IQAi3Va710WdToUFpz8K_gMEAbYlO6AVjpH3BBFPPFR1FkY?e=t7btsN");
+      window.open("https://1drv.ms/b/c/CD638E64F907256B/IQAjxDZtunouTrclkSFfQpj3AaUitaXczqQYCIMs7DwGqCg?e=osE9G3");
     }
   } else {
     resp.textContent = termResponses.naoencontrado[currentLang];
