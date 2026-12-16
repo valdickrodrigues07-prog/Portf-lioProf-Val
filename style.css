@@ -272,10 +272,12 @@ section{
   border-radius: 14px;
   padding: 2rem;
   display: grid;
-  grid-template-columns: auto 1fr;
+  display: flex;
+  grid-template-rows: auto 1fr;
   gap: 1.6rem;
   align-items: start;
   margin-bottom: 1.4rem;
+  flex-direction: column;
 }
 .featured-mark{
   font-family: var(--mono);
@@ -295,7 +297,28 @@ section{
   color: var(--muted);
   max-width: 55ch;
 }
-
+.featured-body{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1.6rem;
+  width: 100%;
+}
+.featured-img{
+  width: 180px;
+  max-width: 35%;
+  flex-shrink: 0;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 50px rgba(0,0,0,.35);
+}
+.featured-info{
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  flex: 1;
+  min-width: 0;
+}
 /* ===================================================
    LISTA DE PROJETOS
    =================================================== */
