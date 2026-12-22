@@ -330,12 +330,23 @@ section{
 /* ===================================================
    LISTA DE PROJETOS
    =================================================== */
+.proj-head{
+  font-size: 1.15rem;
+  margin: 2.4rem 0 .9rem;
+}
+.proj-row h4 a{
+  text-decoration: underline;
+  text-decoration-color: var(--accent2);
+  text-underline-offset: 4px;
+  transition: color .2s;
+}
+.proj-row h4 a:hover{ color: var(--accent2); }
 .proj-list{
   border-top: 1px solid var(--line);
 }
 .proj-row{
   display: grid;
-  grid-template-columns: 1.4fr 2fr auto;
+  grid-template-columns: 1fr 2fr 8.5rem;
   gap: 1rem;
   padding: 1.2rem .2rem;
   border-bottom: 1px solid var(--line);
